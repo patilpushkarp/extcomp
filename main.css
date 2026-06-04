@@ -1,0 +1,114 @@
+:root {
+  --color-black: #000000;
+  --color-navy: #14213d;
+  --color-orange: #fca311;
+  --color-lightgray: #e5e5e5;
+  --color-white: #ffffff;
+}
+
+body {
+  background-color: var(--color-lightgray);
+  color: var(--color-black);
+  font-family: 'Inter', 'Segoe UI', sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 2rem;
+}
+
+h1 {
+  color: var(--color-navy);
+  font-weight: 800;
+  margin-bottom: 2rem;
+  border-bottom: 3px solid var(--color-orange);
+  padding-bottom: 0.5rem;
+  display: inline-block;
+}
+
+h3 {
+  color: var(--color-navy);
+  font-weight: 600;
+}
+
+.card {
+  background-color: var(--color-white);
+  border-radius: 8px;
+  padding: 2rem;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+  height: 100%;
+}
+
+/* Primary Button */
+.primary-btn {
+  background-color: var(--color-orange) !important;
+  color: var(--color-black) !important;
+  font-weight: 600 !important;
+  border: none !important;
+  border-radius: 4px !important;
+  padding: 0.75rem 1.5rem !important;
+  transition: all 0.2s ease !important;
+  cursor: pointer !important;
+}
+
+.primary-btn:hover {
+  background-color: #e08b00 !important;
+  transform: translateY(-2px);
+}
+
+/* Secondary Button */
+.secondary-btn {
+  background-color: var(--color-navy) !important;
+  color: var(--color-white) !important;
+  font-weight: 600 !important;
+  border: none !important;
+  border-radius: 4px !important;
+  padding: 0.5rem 1rem !important;
+  transition: all 0.2s ease !important;
+  cursor: pointer !important;
+}
+
+.secondary-btn:hover {
+  background-color: var(--color-black) !important;
+}
+
+.status-text {
+  margin-top: 1rem;
+  font-size: 0.9rem;
+  color: var(--color-navy);
+  font-weight: 500;
+}
+
+/* JSON Output formatting */
+.json-output textarea {
+  font-family: 'Courier New', Courier, monospace !important;
+  background-color: var(--color-navy) !important;
+  color: var(--color-lightgray) !important;
+  padding: 1rem !important;
+  border-radius: 4px !important;
+  border: 1px solid var(--color-black) !important;
+  width: 100% !important;
+  height: 400px !important;
+  resize: vertical !important;
+}
+
+/* Override Taipy default styles if needed */
+.taipy-file-selector {
+  margin-bottom: 1rem;
+}
+
+/* Thinking Output styling */
+.thinking-output textarea {
+  font-family: 'Courier New', Courier, monospace !important;
+  background-color: #f8f9fa !important;
+  color: #14213d !important;
+  padding: 1rem !important;
+  border-radius: 4px !important;
+  border: 1px solid var(--color-navy) !important;
+  width: 100% !important;
+  height: 400px !important;
+  resize: vertical !important;
+}
